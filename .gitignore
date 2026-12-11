@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model cache
+.cache/
+# Empty generated files
+/clustered_news.csv
+/data/sample_news.csv
